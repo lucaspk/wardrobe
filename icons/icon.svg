@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wardrobe">
+  <rect width="512" height="512" fill="#f7f5f0"/>
+  <rect x="41" y="41" width="430" height="430" rx="72" fill="#f2e6df"/>
+  <rect x="82" y="78" width="348" height="310" rx="36" fill="#fffdf9" stroke="#1a1a1a" stroke-width="9"/>
+  <rect x="100" y="96" width="312" height="274" rx="26" fill="#f7f5f0"/>
+  <rect x="120" y="140" width="272" height="10" rx="5" fill="#1a1a1a"/>
+  <g fill="#1e3a5f">
+    <path d="M148 148a14 14 0 0 1 28 0" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
+    <rect x="148" y="160" width="28" height="10"/>
+    <path d="M132 168h60v118a12 12 0 0 1-12 12h-36a12 12 0 0 1-12-12z"/>
+    <path d="M132 168l-28 10 10 26 18-8zM192 168l28 10-10 26-18-8z"/>
+  </g>
+  <g fill="#8c4938">
+    <path d="M242 148a14 14 0 0 1 28 0" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
+    <rect x="242" y="160" width="28" height="10"/>
+    <path d="M224 168h64v132a12 12 0 0 1-12 12h-40a12 12 0 0 1-12-12z"/>
+    <path d="M224 168l-30 12 12 28 18-10zM288 168l30 12-12 28-18-10z"/>
+  </g>
+  <g fill="#c8b898">
+    <path d="M336 148a14 14 0 0 1 28 0" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
+    <rect x="336" y="160" width="28" height="10"/>
+    <path d="M322 168h56v112a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12z"/>
+    <path d="M322 168l-26 10 10 24 16-8zM378 168l26 10-10 24-16-8z"/>
+  </g>
+  <rect x="91" y="352" width="330" height="28" fill="#f2e6df"/>
+  <line x1="110" y1="352" x2="402" y2="352" stroke="#1a1a1a" stroke-width="4"/>
+  <circle cx="400" cy="432" r="18" fill="#8c4938"/>
+</svg>
