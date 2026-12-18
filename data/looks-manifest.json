@@ -37,7 +37,7 @@
     "camiseta-bermuda": {
       "tops": ["branco", "preto", "azul-marinho", "verde-militar", "vinho", "vermelho", "marrom", "cinza-pedra", "azul-claro", "rosa-claro", "amarelo-claro", "bege"],
       "bottoms": ["bege", "preto", "marrom", "azul-marinho", "verde-militar", "vinho", "branco", "cinza-claro"],
-      "shoes": ["branco"],
+      "shoes": ["branco", "preto", "bege", "cinza-claro"],
       "ocultar": { "calcado": ["caramelo"] }
     },
     "camiseta-calca": {
